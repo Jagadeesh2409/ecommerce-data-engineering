@@ -1,0 +1,226 @@
+id,order_id,payment_method,payment_date,transaction_fee,rejection_reason
+6,424,gift card,2021-12-09 13:43:32,0.8,Referenced order does not exist in valid orders
+9,270,credit card,2022-11-05 11:07:23,13.14,Referenced order does not exist in valid orders
+13,545,credit card,2022-10-15 11:44:56,1.02,Referenced order does not exist in valid orders
+18,335,credit card,2021-12-11 10:50:11,15.85,Referenced order does not exist in valid orders
+19,450,gift card,2021-06-04 09:10:22,7.28,Referenced order does not exist in valid orders
+23,265,credit card,2021-08-17 15:48:54,1.23,Referenced order does not exist in valid orders
+24,210,paypal,2021-01-18 19:29:12,14.18,Referenced order does not exist in valid orders
+28,322,credit card,2021-05-08 10:06:00,0.01,Referenced order does not exist in valid orders
+32,423,paypal,2021-08-09 16:24:12,5.75,Referenced order does not exist in valid orders
+36,459,credit card,2022-06-16 15:07:44,36.06,Referenced order does not exist in valid orders
+42,457,credit card,2021-08-03 10:42:21,1.45,Referenced order does not exist in valid orders
+44,217,gift card,2021-06-02 10:55:49,29.01,Referenced order does not exist in valid orders
+45,441,paypal,2022-01-23 17:39:30,3.91,Referenced order does not exist in valid orders
+47,270,credit card,2021-10-17 14:22:49,0.01,Referenced order does not exist in valid orders
+48,522,credit card,2021-01-30 16:38:23,0.7,Referenced order does not exist in valid orders
+50,129,bank transfer,2022-06-03 15:11:15,19.5,Referenced order does not exist in valid orders
+55,127,gift card,2021-03-03 14:08:33,0.01,Referenced order does not exist in valid orders
+58,531,paypal,2021-01-23 13:22:43,11.32,Referenced order does not exist in valid orders
+60,493,credit card,2022-07-28 15:53:00,0.05,Referenced order does not exist in valid orders
+62,127,credit card,2021-11-19 14:20:09,0.17,Referenced order does not exist in valid orders
+64,4,credit card,2022-05-26 13:18:49,13.38,Referenced order does not exist in valid orders
+65,441,gift card,2022-06-04 11:11:01,0.89,Referenced order does not exist in valid orders
+66,182,paypal,2021-09-24 21:50:23,11.91,Referenced order does not exist in valid orders
+69,305,paypal,2022-03-29 13:30:58,28.28,Referenced order does not exist in valid orders
+70,286,gift card,2021-04-13 15:32:44,29.82,Referenced order does not exist in valid orders
+71,276,gift card,2021-07-24 13:09:33,19.69,Referenced order does not exist in valid orders
+76,41,credit card,2022-08-06 09:38:53,1.51,Referenced order does not exist in valid orders
+78,265,paypal,2022-05-17 11:26:42,2.13,Referenced order does not exist in valid orders
+83,195,gift card,2021-01-19 11:49:32,6.46,Referenced order does not exist in valid orders
+84,129,bank transfer,2021-03-31 15:26:33,19.36,Referenced order does not exist in valid orders
+85,355,credit card,2021-06-09 10:12:12,20.05,Referenced order does not exist in valid orders
+89,203,credit card,2021-11-08 13:04:12,0.45,Referenced order does not exist in valid orders
+90,322,credit card,2022-05-12 12:02:25,12.45,Referenced order does not exist in valid orders
+92,392,paypal,2021-08-24 15:36:18,17.04,Referenced order does not exist in valid orders
+96,552,credit card,2021-07-20 13:56:13,23.22,Referenced order does not exist in valid orders
+100,177,paypal,2022-08-17 14:58:17,24.02,Referenced order does not exist in valid orders
+114,529,credit card,2021-07-07 14:33:25,17.16,Referenced order does not exist in valid orders
+115,77,paypal,2021-08-16 08:18:00,4.06,Referenced order does not exist in valid orders
+118,29,gift card,2022-02-06 04:00:26,39.5,Referenced order does not exist in valid orders
+121,20,paypal,2021-05-10 09:11:22,11.81,Referenced order does not exist in valid orders
+131,39,paypal,2022-08-23 12:33:10,41.08,Referenced order does not exist in valid orders
+133,571,paypal,2022-07-15 11:05:37,23.83,Referenced order does not exist in valid orders
+134,288,bank transfer,2022-04-04 14:01:41,0.53,Referenced order does not exist in valid orders
+137,58,paypal,2021-10-22 16:22:30,8.74,Referenced order does not exist in valid orders
+141,599,paypal,2021-02-10 11:55:38,18.08,Referenced order does not exist in valid orders
+143,406,credit card,2022-07-07 13:46:31,16.1,Referenced order does not exist in valid orders
+148,203,gift card,2021-04-12 09:01:57,31.98,Referenced order does not exist in valid orders
+149,447,bank transfer,2021-09-23 13:59:38,11.72,Referenced order does not exist in valid orders
+156,531,credit card,2022-07-07 10:31:15,15.68,Referenced order does not exist in valid orders
+157,208,gift card,2023-01-01 15:27:39,0.32,Referenced order does not exist in valid orders
+162,378,paypal,2021-12-20 09:48:08,10.91,Referenced order does not exist in valid orders
+166,457,credit card,2022-02-12 13:10:54,19.34,Referenced order does not exist in valid orders
+167,593,bank transfer,2022-07-05 11:53:27,2.01,Referenced order does not exist in valid orders
+171,576,paypal,2021-09-08 12:13:01,1.66,Referenced order does not exist in valid orders
+173,597,paypal,2022-12-20 16:47:11,5.16,Referenced order does not exist in valid orders
+177,136,paypal,2021-04-04 11:42:29,14.23,Referenced order does not exist in valid orders
+179,404,credit card,2022-04-09 05:30:30,0.01,Referenced order does not exist in valid orders
+185,321,credit card,2022-04-10 16:04:02,2.14,Referenced order does not exist in valid orders
+186,211,paypal,2022-01-10 10:52:39,5.51,Referenced order does not exist in valid orders
+188,365,credit card,2021-10-01 09:28:10,0.42,Referenced order does not exist in valid orders
+190,123,bank transfer,2022-05-22 15:55:34,0.18,Referenced order does not exist in valid orders
+192,507,gift card,2022-10-03 15:24:48,33.54,Referenced order does not exist in valid orders
+194,459,credit card,2022-12-30 17:29:25,16.17,Referenced order does not exist in valid orders
+195,313,credit card,2022-04-12 21:35:49,21.4,Referenced order does not exist in valid orders
+197,399,credit card,2022-11-30 16:14:40,2.54,Referenced order does not exist in valid orders
+199,266,credit card,2021-04-09 10:04:45,5.39,Referenced order does not exist in valid orders
+200,56,gift card,2021-03-16 10:38:00,39.55,Referenced order does not exist in valid orders
+201,374,paypal,2021-08-01 10:17:22,8.7,Referenced order does not exist in valid orders
+202,195,credit card,2021-06-30 13:19:44,38.88,Referenced order does not exist in valid orders
+204,507,gift card,2022-03-23 11:36:31,45.02,Referenced order does not exist in valid orders
+205,53,credit card,2021-05-03 13:12:02,25.15,Referenced order does not exist in valid orders
+206,222,credit card,2021-07-29 14:50:05,49.18,Referenced order does not exist in valid orders
+210,507,credit card,2021-01-29 15:06:35,0.0,Referenced order does not exist in valid orders
+211,75,paypal,2021-04-29 18:01:43,39.72,Referenced order does not exist in valid orders
+216,399,credit card,2022-11-16 09:31:20,1.39,Referenced order does not exist in valid orders
+219,135,credit card,2021-04-11 11:52:07,34.18,Referenced order does not exist in valid orders
+221,123,gift card,2022-03-14 10:09:40,5.66,Referenced order does not exist in valid orders
+222,270,paypal,2022-12-11 14:27:35,25.21,Referenced order does not exist in valid orders
+223,75,paypal,2021-06-14 10:22:17,47.8,Referenced order does not exist in valid orders
+224,63,credit card,2022-10-02 16:18:35,25.01,Referenced order does not exist in valid orders
+227,200,gift card,2022-09-03 11:42:58,30.62,Referenced order does not exist in valid orders
+228,510,credit card,2021-11-02 15:31:01,35.11,Referenced order does not exist in valid orders
+229,411,credit card,2022-09-01 15:54:02,38.84,Referenced order does not exist in valid orders
+231,106,credit card,2022-03-08 15:28:58,4.6,Referenced order does not exist in valid orders
+238,41,paypal,2022-11-17 13:57:57,29.64,Referenced order does not exist in valid orders
+239,352,paypal,2022-03-07 13:40:01,24.55,Referenced order does not exist in valid orders
+240,147,credit card,2022-11-11 13:26:09,35.36,Referenced order does not exist in valid orders
+241,352,gift card,2021-08-20 16:40:44,20.47,Referenced order does not exist in valid orders
+243,81,credit card,2022-08-29 11:50:51,13.93,Referenced order does not exist in valid orders
+246,399,credit card,2022-03-08 18:58:24,34.85,Referenced order does not exist in valid orders
+248,530,paypal,2022-06-28 10:10:26,24.81,Referenced order does not exist in valid orders
+251,337,bank transfer,2022-05-23 13:15:41,6.36,Referenced order does not exist in valid orders
+255,158,paypal,2021-02-16 09:33:56,31.24,Referenced order does not exist in valid orders
+257,246,credit card,2021-05-18 09:37:07,21.18,Referenced order does not exist in valid orders
+260,249,paypal,2021-08-06 15:34:05,9.15,Referenced order does not exist in valid orders
+264,146,bank transfer,2022-05-21 18:51:31,11.88,Referenced order does not exist in valid orders
+267,79,credit card,2021-04-05 10:09:51,6.77,Referenced order does not exist in valid orders
+272,260,credit card,2021-12-15 21:54:34,6.68,Referenced order does not exist in valid orders
+278,106,credit card,2021-06-26 07:43:39,5.79,Referenced order does not exist in valid orders
+279,245,credit card,2022-12-08 16:57:21,0.8,Referenced order does not exist in valid orders
+281,218,paypal,2021-08-03 13:30:05,15.3,Referenced order does not exist in valid orders
+283,269,gift card,2022-07-27 09:15:33,6.52,Referenced order does not exist in valid orders
+284,545,paypal,2021-12-13 17:38:44,1.6,Referenced order does not exist in valid orders
+286,182,bank transfer,2021-12-04 17:29:43,37.36,Referenced order does not exist in valid orders
+288,556,credit card,2021-05-12 09:40:17,4.9,Referenced order does not exist in valid orders
+289,519,gift card,2022-04-20 15:39:19,25.27,Referenced order does not exist in valid orders
+291,531,credit card,2021-08-20 16:42:08,48.1,Referenced order does not exist in valid orders
+293,276,bank transfer,2021-09-30 14:40:36,42.31,Referenced order does not exist in valid orders
+294,530,gift card,2022-07-13 10:06:03,1.71,Referenced order does not exist in valid orders
+296,438,gift card,2021-03-04 16:06:56,29.35,Referenced order does not exist in valid orders
+302,434,gift card,2022-09-25 18:33:12,16.78,Referenced order does not exist in valid orders
+304,138,credit card,2021-08-18 16:15:18,16.68,Referenced order does not exist in valid orders
+305,596,credit card,2022-07-14 16:20:28,8.43,Referenced order does not exist in valid orders
+306,146,credit card,2022-12-26 08:09:07,9.75,Referenced order does not exist in valid orders
+307,186,credit card,2021-09-22 10:45:04,10.77,Referenced order does not exist in valid orders
+308,63,paypal,2021-12-12 12:50:54,8.15,Referenced order does not exist in valid orders
+310,182,credit card,2022-02-26 15:11:39,26.22,Referenced order does not exist in valid orders
+311,111,credit card,2022-12-09 12:23:18,21.69,Referenced order does not exist in valid orders
+316,485,credit card,2021-01-19 07:25:56,2.86,Referenced order does not exist in valid orders
+319,20,paypal,2021-11-15 14:09:51,5.94,Referenced order does not exist in valid orders
+324,205,gift card,2021-10-22 09:09:36,35.92,Referenced order does not exist in valid orders
+325,510,paypal,2021-09-02 14:21:15,6.0,Referenced order does not exist in valid orders
+326,313,paypal,2022-08-16 10:41:47,30.06,Referenced order does not exist in valid orders
+328,448,credit card,2021-07-09 11:38:00,0.16,Referenced order does not exist in valid orders
+331,107,paypal,2022-03-14 17:52:56,25.75,Referenced order does not exist in valid orders
+333,556,paypal,2021-07-21 09:27:08,21.29,Referenced order does not exist in valid orders
+334,450,gift card,2021-04-15 11:36:09,15.27,Referenced order does not exist in valid orders
+335,183,credit card,2022-03-25 15:45:23,13.17,Referenced order does not exist in valid orders
+337,378,credit card,2022-04-15 09:53:48,36.57,Referenced order does not exist in valid orders
+341,440,credit card,2021-02-08 13:06:05,1.24,Referenced order does not exist in valid orders
+349,368,credit card,2022-11-23 14:17:32,7.96,Referenced order does not exist in valid orders
+351,465,paypal,2021-07-25 08:10:26,44.79,Referenced order does not exist in valid orders
+353,411,paypal,2022-01-22 09:12:20,0.19,Referenced order does not exist in valid orders
+355,102,credit card,2021-04-23 14:55:30,0.21,Referenced order does not exist in valid orders
+356,107,credit card,2021-05-21 10:39:08,0.43,Referenced order does not exist in valid orders
+359,321,paypal,2021-05-17 15:43:32,0.05,Referenced order does not exist in valid orders
+361,279,credit card,2022-11-16 10:28:43,19.53,Referenced order does not exist in valid orders
+362,41,paypal,2022-05-25 17:50:08,14.12,Referenced order does not exist in valid orders
+363,189,credit card,2021-08-11 10:27:55,10.82,Referenced order does not exist in valid orders
+368,218,credit card,2022-11-28 11:29:29,13.37,Referenced order does not exist in valid orders
+371,529,paypal,2021-04-14 16:22:33,15.43,Referenced order does not exist in valid orders
+372,39,credit card,2021-10-11 13:47:38,5.49,Referenced order does not exist in valid orders
+374,286,paypal,2022-04-26 10:35:38,4.09,Referenced order does not exist in valid orders
+375,313,credit card,2022-09-23 16:52:58,2.87,Referenced order does not exist in valid orders
+379,493,credit card,2022-09-16 14:03:59,43.44,Referenced order does not exist in valid orders
+380,502,bank transfer,2021-10-10 16:04:04,9.13,Referenced order does not exist in valid orders
+381,103,paypal,2021-08-08 11:23:24,0.74,Referenced order does not exist in valid orders
+386,484,paypal,2021-07-08 15:41:16,29.36,Referenced order does not exist in valid orders
+388,456,gift card,2022-01-05 09:40:04,40.7,Referenced order does not exist in valid orders
+393,522,credit card,2022-04-16 14:50:44,3.82,Referenced order does not exist in valid orders
+395,130,credit card,2021-12-04 15:34:24,22.36,Referenced order does not exist in valid orders
+398,423,bank transfer,2021-09-02 17:05:38,3.71,Referenced order does not exist in valid orders
+399,136,bank transfer,2022-06-28 12:50:21,1.95,Referenced order does not exist in valid orders
+401,145,gift card,2022-08-31 11:11:27,48.64,Referenced order does not exist in valid orders
+402,172,credit card,2021-10-07 16:26:37,0.15,Referenced order does not exist in valid orders
+405,531,credit card,2021-07-18 09:34:43,37.06,Referenced order does not exist in valid orders
+406,82,credit card,2021-03-23 17:37:09,24.61,Referenced order does not exist in valid orders
+407,551,credit card,2022-08-19 08:38:24,48.38,Referenced order does not exist in valid orders
+408,177,paypal,2022-05-08 12:35:20,1.65,Referenced order does not exist in valid orders
+412,529,credit card,2022-05-05 14:23:54,39.98,Referenced order does not exist in valid orders
+417,182,gift card,2021-07-11 03:01:08,42.73,Referenced order does not exist in valid orders
+422,455,paypal,2021-11-13 15:58:31,8.87,Referenced order does not exist in valid orders
+426,522,gift card,2022-05-20 10:34:00,21.64,Referenced order does not exist in valid orders
+428,458,paypal,2022-04-15 13:34:30,48.19,Referenced order does not exist in valid orders
+438,386,paypal,2021-11-20 14:28:36,46.57,Referenced order does not exist in valid orders
+440,195,bank transfer,2022-08-29 08:31:05,31.3,Referenced order does not exist in valid orders
+444,53,paypal,2022-10-06 08:38:33,15.76,Referenced order does not exist in valid orders
+446,576,bank transfer,2022-07-23 09:06:42,4.35,Referenced order does not exist in valid orders
+447,519,credit card,2021-07-12 17:56:53,1.64,Referenced order does not exist in valid orders
+450,70,credit card,2021-04-15 05:58:30,48.03,Referenced order does not exist in valid orders
+451,339,paypal,2022-06-23 13:58:25,8.5,Referenced order does not exist in valid orders
+452,458,paypal,2021-12-29 11:14:40,33.36,Referenced order does not exist in valid orders
+455,290,credit card,2022-01-01 15:25:47,5.6,Referenced order does not exist in valid orders
+457,25,credit card,2021-09-17 15:31:49,37.93,Referenced order does not exist in valid orders
+459,30,paypal,2021-04-27 17:54:27,14.63,Referenced order does not exist in valid orders
+464,310,gift card,2022-10-09 14:59:51,43.93,Referenced order does not exist in valid orders
+465,423,gift card,2022-05-31 14:13:05,48.55,Referenced order does not exist in valid orders
+467,291,paypal,2021-09-24 16:48:33,2.21,Referenced order does not exist in valid orders
+468,13,paypal,2021-10-05 16:14:26,8.92,Referenced order does not exist in valid orders
+470,105,credit card,2022-06-05 16:09:46,33.92,Referenced order does not exist in valid orders
+471,489,gift card,2022-09-05 11:32:17,46.55,Referenced order does not exist in valid orders
+475,402,gift card,2021-03-28 14:56:45,0.29,Referenced order does not exist in valid orders
+481,4,credit card,2022-06-20 14:48:50,12.61,Referenced order does not exist in valid orders
+482,102,credit card,2022-09-04 08:13:19,35.73,Referenced order does not exist in valid orders
+487,335,paypal,2022-07-17 12:38:33,0.43,Referenced order does not exist in valid orders
+495,242,paypal,2022-07-20 12:17:27,3.08,Referenced order does not exist in valid orders
+501,210,bank transfer,2021-01-15 13:19:08,20.35,Referenced order does not exist in valid orders
+506,195,credit card,2022-09-30 15:36:55,32.62,Referenced order does not exist in valid orders
+508,195,credit card,2021-07-17 12:51:03,5.74,Referenced order does not exist in valid orders
+509,411,paypal,2021-02-04 22:50:01,43.31,Referenced order does not exist in valid orders
+513,371,credit card,2022-08-08 09:56:22,37.22,Referenced order does not exist in valid orders
+518,424,credit card,2021-01-06 08:32:13,14.78,Referenced order does not exist in valid orders
+519,597,bank transfer,2022-04-08 09:13:58,1.85,Referenced order does not exist in valid orders
+523,303,paypal,2021-10-09 09:36:52,14.02,Referenced order does not exist in valid orders
+527,202,gift card,2021-02-13 18:13:08,2.86,Referenced order does not exist in valid orders
+528,551,credit card,2021-09-02 11:44:21,32.02,Referenced order does not exist in valid orders
+531,339,credit card,2022-10-13 10:05:43,32.34,Referenced order does not exist in valid orders
+536,529,paypal,2021-04-16 07:20:33,42.84,Referenced order does not exist in valid orders
+537,155,credit card,2022-07-31 16:43:35,15.74,Referenced order does not exist in valid orders
+543,368,credit card,2022-08-09 13:39:26,45.59,Referenced order does not exist in valid orders
+547,552,credit card,2022-04-09 19:55:42,14.06,Referenced order does not exist in valid orders
+549,476,credit card,2021-10-19 10:57:41,0.82,Referenced order does not exist in valid orders
+552,203,credit card,2021-07-09 11:17:17,44.41,Referenced order does not exist in valid orders
+556,148,credit card,2021-03-06 13:16:43,19.54,Referenced order does not exist in valid orders
+557,364,credit card,2021-12-30 09:29:04,3.98,Referenced order does not exist in valid orders
+558,322,paypal,2021-08-15 10:24:16,25.52,Referenced order does not exist in valid orders
+561,364,credit card,2022-04-17 11:50:28,11.37,Referenced order does not exist in valid orders
+562,35,paypal,2022-04-14 21:09:42,14.39,Referenced order does not exist in valid orders
+564,571,paypal,2022-11-12 09:47:33,9.01,Referenced order does not exist in valid orders
+565,339,paypal,2022-08-06 18:05:19,36.16,Referenced order does not exist in valid orders
+567,571,credit card,2021-07-02 12:52:04,10.88,Referenced order does not exist in valid orders
+568,121,bank transfer,2021-05-29 11:12:36,3.66,Referenced order does not exist in valid orders
+574,35,credit card,2021-05-09 09:25:28,6.33,Referenced order does not exist in valid orders
+575,50,credit card,2022-10-14 07:40:43,23.23,Referenced order does not exist in valid orders
+578,135,gift card,2021-11-24 11:38:26,47.88,Referenced order does not exist in valid orders
+579,391,credit card,2021-07-11 13:33:04,32.92,Referenced order does not exist in valid orders
+580,297,paypal,2021-12-02 16:50:31,1.31,Referenced order does not exist in valid orders
+583,50,credit card,2022-05-23 14:24:40,49.69,Referenced order does not exist in valid orders
+587,504,credit card,2021-06-19 08:14:41,18.55,Referenced order does not exist in valid orders
+588,290,credit card,2021-11-01 11:01:09,25.62,Referenced order does not exist in valid orders
+589,322,paypal,2021-12-13 14:03:54,5.8,Referenced order does not exist in valid orders
+591,291,credit card,2021-03-30 10:52:15,40.25,Referenced order does not exist in valid orders
+594,158,credit card,2021-05-02 08:28:38,43.89,Referenced order does not exist in valid orders
+595,447,credit card,2022-11-19 13:20:51,19.76,Referenced order does not exist in valid orders
+597,481,credit card,2021-03-18 19:47:48,6.05,Referenced order does not exist in valid orders
